@@ -1,0 +1,37 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.user
+*.suo
+
+# Compiled files
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.exe
+*.dll
+*.so
+*.a
+
+# CMake / test artifacts
+CMakeCache.txt
+CMakeFiles/
+Testing/
+*.log
+
+# Editor backups
+*~
+*.swp
